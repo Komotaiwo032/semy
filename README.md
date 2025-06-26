@@ -17,7 +17,7 @@ This script automates the setup, funding, deployment, and interaction with a sma
 ## 📦 Installation
 Clone the repository:
 ```sh
-git clone https://github.com/yourusername/Seismic-contract-deployer.git
+git clone https://github.com/bigray0x/Seismic-contract-deployer.git
 cd Seismic-contract-deployer
 
 next,
